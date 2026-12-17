@@ -1,0 +1,247 @@
+Kestrel Ridge Bank Limited
+Enhanced Customer Due Diligence Policy
+Version 3.2 | Effective 1 March 2026
+Classification: Internal
+Policy owner | Money Laundering Reporting Officer (MLRO)
+Approved by | Board Risk Committee, 18 February 2026
+Next review due | February 2027
+Applies to | All business lines, staff and contractors of Kestrel Ridge Bank Limited
+Related documents | Financial Crime Policy; Customer Due Diligence Policy; Customer Risk Assessment Methodology; Transaction Monitoring Standard; Sanctions Policy
+
+Document control
+
+Version | Date | Summary of changes | Author
+2.0 | June 2022 | Full rewrite following firm-wide risk assessment | Financial Crime Compliance
+3.0 | March 2024 | Domestic PEP approach updated; approval matrix revised | Financial Crime Compliance
+3.1 | April 2025 | Correspondent banking section expanded | Financial Crime Compliance
+3.2 | February 2026 | Annual review; minor drafting changes; Appendix A checklist added | MLRO
+
+Contents
+
+1. Purpose and scope
+2. Regulatory framework
+3. Definitions
+4. Roles and responsibilities
+5. When enhanced due diligence must be applied
+6. Enhanced due diligence measures
+7. Specific enhanced due diligence situations
+8. Approvals and escalation
+9. Ongoing monitoring and periodic review
+10. Declining and exiting relationships
+11. Record keeping
+12. Training
+13. Policy governance
+Appendix A: EDD checklist
+Appendix B: Higher-risk factors
+
+1. Purpose and scope
+
+1.1 This Policy sets out the minimum standards Kestrel Ridge Bank Limited (the “Bank”) applies when a customer relationship or transaction presents a higher risk of money laundering or terrorist financing and enhanced customer due diligence (“EDD”) is required.
+1.2 EDD is applied in addition to, and not instead of, the customer due diligence (“CDD”) measures set out in the Bank's Customer Due Diligence Policy.
+1.3 This Policy applies to all customers of the Bank's Retail, Private Banking, Commercial Banking and Transaction Banking divisions, including respondent institutions to which the Bank provides correspondent services.
+1.4 The Bank does not provide life insurance or other long-term insurance products. Requirements relating to the beneficiaries of life insurance policies therefore do not apply to the Bank and are outside the scope of this Policy.
+1.5 Compliance with this Policy is mandatory. Any deviation requires a documented dispensation approved by the MLRO.
+
+2. Regulatory framework
+
+2.1 This Policy is designed to meet the Bank's obligations under:
+    - the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (the “MLRs”), in particular regulations 33 to 35;
+    - the Proceeds of Crime Act 2002 and the Terrorism Act 2000;
+    - the FCA Handbook, including SYSC 6.3; and
+    - guidance issued by the Joint Money Laundering Steering Group (“JMLSG”) and the FCA's guidance on the treatment of politically exposed persons.
+
+3. Definitions
+
+Term | Meaning
+Beneficial owner | Has the meaning given in regulations 5 and 6 of the MLRs.
+Business-Wide Risk Assessment (BWRA) | The Bank's assessment of the money laundering and terrorist financing risks to which its business is subject, maintained by Financial Crime Compliance.
+Customer Risk Assessment (CRA) | The risk rating (Low, Medium or High) assigned to each customer under the Customer Risk Assessment Methodology.
+High-risk third country | A country identified by the European Commission as a high-risk third country in Commission Delegated Regulation (EU) 2016/1675, as amended.
+Politically exposed person (PEP) | An individual entrusted with prominent public functions, other than as a middle-ranking or more junior official, as described in section 7.3.
+Family member | The spouse or civil partner of a PEP; the children of a PEP and their spouses or civil partners; and the parents of a PEP.
+Domestic PEP | A PEP entrusted with prominent public functions by the United Kingdom.
+Respondent | A credit or financial institution to which the Bank provides correspondent services.
+Senior Management | An officer or employee of the Bank with sufficient knowledge of the Bank's money laundering and terrorist financing risk exposure, and sufficient authority, to take decisions affecting that exposure. The individuals designated for EDD approvals are listed in section 8.
+Shell bank | A credit or financial institution incorporated in a jurisdiction in which it has no physical presence involving meaningful decision-making and management, and which is not part of a regulated financial group.
+Source of funds (SoF) | The origin of the particular funds or assets involved in the business relationship or transaction.
+Source of wealth (SoW) | The origin of the customer's total body of wealth.
+
+4. Roles and responsibilities
+
+4.1 Board Risk Committee approves this Policy and receives quarterly management information on EDD relationships, approvals and overdue reviews.
+4.2 MLRO owns this Policy, oversees its implementation, and approves dispensations.
+4.3 Relationship Managers (first line) identify EDD triggers, gather EDD information and documentation, and prepare the EDD file for approval.
+4.4 Financial Crime Compliance (second line) reviews every EDD file before approval, provides challenge, and performs quality assurance testing on a sample of EDD files each quarter.
+4.5 Internal Audit (third line) provides independent assurance on the design and operating effectiveness of EDD controls.
+
+5. When enhanced due diligence must be applied
+
+5.1 Relationship Managers must apply EDD measures and enhanced ongoing monitoring, in addition to standard CDD, in each of the situations described in sections 5.2 to 5.7.
+
+5.2 High risk identified through risk assessment
+
+5.2.1 Where a customer is rated High under the Customer Risk Assessment Methodology, or where the Business-Wide Risk Assessment identifies the customer's sector, product or delivery channel as presenting a high risk of money laundering or terrorist financing.
+
+5.3 High-risk third countries
+
+5.3.1 Where the Bank has, or proposes to have, a business relationship with a person established in a high-risk third country, or undertakes any transaction subject to CDD in which either party is established in a high-risk third country.
+5.3.2 A person is established in a country if: (a) for a legal person, it is incorporated in, or has its principal place of business in, that country (or, for a credit or financial institution, its principal regulatory authority is in that country); or (b) for an individual, they are resident in that country. Being born in a country is not, by itself, being established there.
+5.3.3 Section 5.3.1 does not apply to a customer that is a branch or majority-owned subsidiary of an entity established in a third country where: the parent entity is subject to, and supervised for compliance with, AML requirements equivalent to those in the UK; the branch or subsidiary complies fully with the group's policies and procedures; and Financial Crime Compliance, applying a risk-based approach, does not consider EDD necessary. The reasons must be recorded.
+
+5.4 Correspondent relationships
+
+5.4.1 Where the Bank has, or proposes to have, a correspondent relationship involving the execution of payments with a credit or financial institution from outside the United Kingdom.
+
+5.5 Politically exposed persons
+
+5.5.1 Where the Bank determines that a customer or potential customer, or the beneficial owner of a customer, is a PEP or a family member of a PEP.
+
+5.6 Complex or unusual transactions
+
+5.6.1 Where a transaction is unusually complex or unusually large, given the nature of the transaction, or where there is an unusual pattern of transactions.
+
+5.7 Other higher-risk situations
+
+5.7.1 In any other case which, by its nature, can present a higher risk of money laundering or terrorist financing, having regard to the risk factors in Appendix B.
+
+6. Enhanced due diligence measures
+
+6.1 Minimum EDD measures
+
+6.1.1 In every case where EDD applies, the Relationship Manager must:
+    (a) obtain additional information on the customer and on the customer's beneficial owner(s);
+    (b) obtain additional information on the intended nature of the business relationship;
+    (c) establish the source of funds and, for relationships rated High, the source of wealth;
+    (d) obtain Senior Management approval in accordance with section 8; and
+    (e) place the relationship under enhanced ongoing monitoring (see section 9).
+
+6.2 Additional measures
+
+6.2.1 Depending on the risks in the particular case, the Bank will also, where appropriate:
+    (a) seek additional independent, reliable sources to verify the information provided;
+    (b) take additional steps to understand the background, ownership and financial situation of the customer and of other parties to the transaction;
+    (c) take further steps to be satisfied that the transaction is consistent with the purpose and intended nature of the business relationship; and
+    (d) increase the monitoring of the business relationship, including greater scrutiny of transactions.
+
+6.3 Assessing risk factors
+
+6.3.1 When assessing whether there is a high risk of money laundering or terrorist financing, and the extent of EDD measures required, staff must take account of the customer, product, service, transaction, delivery channel and geographical risk factors set out in Appendix B.
+6.3.2 The presence of one or more risk factors does not always mean that the risk is high. Staff must consider the factors together and record the reasons for their conclusion.
+
+7. Specific enhanced due diligence situations
+
+7.1 High-risk third countries
+
+7.1.1 Where section 5.3 applies, EDD must include:
+    (a) obtaining additional information on the customer and on the customer's beneficial owner;
+    (b) obtaining additional information on the intended nature of the business relationship;
+    (c) obtaining information on the source of funds and source of wealth of the customer and of the customer's beneficial owner;
+    (d) obtaining Senior Management approval for establishing or continuing the business relationship; and
+    (e) conducting enhanced monitoring of the relationship by increasing the number and timing of controls applied and selecting patterns of transactions that need further examination.
+7.1.2 Financial Crime Compliance will circulate updates to the list of high-risk third countries to all business lines within five working days of publication.
+
+7.2 Correspondent relationships
+
+7.2.1 Before establishing a correspondent relationship with a respondent from outside the United Kingdom, and in addition to the measures in section 6, the Bank must:
+    (a) gather sufficient information about the respondent to understand fully the nature of its business;
+    (b) determine from publicly available information from credible sources the reputation of the respondent and the quality of supervision to which it is subject;
+    (c) assess the respondent's anti-money laundering and counter-terrorist financing controls, including by obtaining a completed Wolfsberg Group CBDDQ;
+    (d) obtain Senior Management approval before establishing the new relationship; and
+    (e) document the respective responsibilities of the Bank and the respondent in a signed correspondent services agreement.
+7.2.2 The Bank will not enter into, or continue, a correspondent relationship with a shell bank. Respondents must confirm annually that they are not shell banks.
+7.2.3 Correspondent relationships are reviewed at least annually, or sooner on a trigger event such as adverse media or a change in the respondent's ownership.
+
+7.3 Politically exposed persons
+
+7.3.1 Identification. All customers and beneficial owners are screened against a commercial PEP database at onboarding and daily thereafter. Relationship Managers must also record any PEP connection disclosed by the customer or otherwise known to them.
+7.3.2 Prominent public functions include: heads of state, heads of government, ministers and deputy or assistant ministers; members of parliament or similar legislative bodies; members of the governing bodies of political parties; members of supreme or constitutional courts or other high-level judicial bodies; members of courts of auditors or of the boards of central banks; ambassadors, chargés d'affaires and high-ranking officers in the armed forces; members of the administrative, management or supervisory bodies of state-owned enterprises; and directors, deputy directors and board members of international organisations.
+7.3.3 Risk assessment. Where a customer or potential customer is a PEP or a family member of a PEP, the Relationship Manager must assess the level of risk associated with that customer and the extent of EDD measures to be applied, taking account of the BWRA and of any relevant information provided by the FCA or HM Treasury.
+7.3.4 Domestic PEPs. The starting point for the assessment of a domestic PEP, or a family member of a domestic PEP, is that they present a lower level of risk than a non-domestic PEP. Where no other enhanced risk factors are present, the extent of EDD measures applied will be less than for a non-domestic PEP.
+7.3.5 Measures. Before establishing or continuing a business relationship with a PEP or a family member of a PEP, the Bank must:
+    (a) obtain Senior Management approval (see section 8);
+    (b) take adequate measures to establish the source of wealth and source of funds involved in the proposed business relationship or transactions; and
+    (c) where the relationship is entered into, conduct enhanced ongoing monitoring of the relationship.
+7.3.6 Former PEPs. Where a PEP is no longer entrusted with a prominent public function, the measures in section 7.3.5 will continue to apply for six months from the date on which the person ceased to hold that function. After that period the customer may be treated as a standard-risk customer unless other higher-risk factors are present.
+7.3.7 When a PEP leaves office, the measures in section 7.3.5 cease to apply to that PEP's family members.
+
+7.4 Complex or unusual transactions
+
+7.4.1 Where section 5.6 applies, the Bank must, as far as reasonably possible, examine the background and purpose of the transaction, and increase the degree and nature of monitoring of the business relationship in order to determine whether the transaction or the relationship appears to be suspicious.
+7.4.2 Where staff are not satisfied with the explanation obtained, they must submit an internal suspicious activity report to the MLRO without delay and must not tip off the customer.
+
+8. Approvals and escalation
+
+8.1 EDD approvals must be obtained from the Senior Management approvers below before the relationship is established or, for existing customers, within 10 working days of the trigger being identified. Approvals must be recorded in the customer file.
+EDD situation | Approver (Senior Management) | Financial Crime Compliance review
+High risk (CRA rating High) | Divisional Managing Director | Required
+High-risk third country | Chief Risk Officer or another Executive Committee member | Required
+Correspondent relationship | Chief Risk Officer or another Executive Committee member | Required
+Non-domestic PEP or family member | Executive Committee member and MLRO | Required
+Domestic PEP or family member (no other risk factors) | Head of Financial Crime | Required
+Complex or unusual transaction | Divisional Managing Director | Required where SAR considered
+
+9. Ongoing monitoring and periodic review
+
+9.1 All EDD relationships are flagged in the transaction monitoring system and subject to lower alert thresholds and enhanced scenario coverage.
+9.2 EDD relationships are reviewed in full at least every 12 months. The review must refresh the information obtained under section 6, re-confirm source of wealth and source of funds where relevant, and re-obtain approval under section 8 to continue the relationship.
+9.3 A trigger event (for example adverse media, a material change in ownership or activity, or a relevant alert) requires an event-driven review within 30 days.
+
+10. Declining and exiting relationships
+
+10.1 Where EDD cannot be completed to the Bank's satisfaction, the Bank must not establish the business relationship or carry out the transaction and, for existing customers, must take steps to terminate the relationship. The MLRO must consider whether a suspicious activity report is required.
+10.2 Where a customer is found to have provided false or stolen identification documents, the relationship must be referred to the MLRO, who will consider whether to submit a suspicious activity report and whether the relationship should be exited.
+
+11. Record keeping
+
+11.1 All EDD information, documents, risk assessments and approvals must be kept for at least five years after the end of the business relationship or the date of the occasional transaction.
+
+12. Training
+
+12.1 All customer-facing staff and Financial Crime Compliance staff complete EDD training on joining and annually thereafter. Completion is reported to the Board Risk Committee.
+
+13. Policy governance
+
+13.1 This Policy is reviewed at least annually by the MLRO and approved by the Board Risk Committee, or sooner following a material change in law, regulation or the Bank's risk profile.
+
+Appendix A: EDD checklist
+
+To be completed by the Relationship Manager and retained on the customer file.
+# | Check | Done
+1 | EDD trigger(s) identified and recorded (section 5) | [ ]
+2 | Additional information on customer and beneficial owner(s) obtained | [ ]
+3 | Purpose and intended nature of relationship documented | [ ]
+4 | Source of funds evidenced | [ ]
+5 | Source of wealth evidenced (High risk, PEP, high-risk third country) | [ ]
+6 | Adverse media and sanctions screening completed | [ ]
+7 | Situation-specific measures completed (section 7) | [ ]
+8 | Financial Crime Compliance review completed | [ ]
+9 | Senior Management approval obtained and recorded (section 8) | [ ]
+10 | Enhanced monitoring flag set; review date scheduled | [ ]
+
+Appendix B: Higher-risk factors
+
+Customer risk factors
+
+    - the business relationship is conducted in unusual circumstances;
+    - the customer is resident in a geographical area of high risk;
+    - the customer is a legal person or arrangement that is a vehicle for holding personal assets;
+    - the customer is a company with nominee shareholders or shares in bearer form;
+    - the customer is a cash-intensive business;
+    - the customer's corporate structure is unusual or excessively complex given the nature of its business.
+
+Product, service, transaction and delivery channel risk factors
+
+    - the product involves private banking;
+    - the product or transaction might favour anonymity;
+    - non-face-to-face relationships or transactions without safeguards such as a compliant electronic identification process;
+    - payments received from unknown or unassociated third parties;
+    - new products, business practices or delivery mechanisms, or the use of new or developing technologies;
+    - the provision of nominee directors, nominee shareholders or shadow directors, or the formation of companies in a third country.
+
+Geographical risk factors
+
+    - countries identified by credible sources (such as FATF mutual evaluations) as not having effective AML/CTF systems;
+    - countries identified by credible sources as having significant levels of corruption or other criminal activity, such as terrorism, money laundering or the production and supply of illicit drugs;
+    - countries subject to sanctions, embargoes or similar measures;
+    - countries providing funding or support for terrorism, or with designated terrorist organisations operating within their territory;
+    - countries identified by FATF, the IMF, the World Bank, the OECD or other international bodies as not implementing the FATF Recommendations.

@@ -1,0 +1,1457 @@
+{
+ "document": "KRB_EDD_Policy_v3.2.pdf",
+ "pages": 10,
+ "extracted_by": "scripts/extract_policy.py",
+ "page_furniture_removed": [
+  "Fictional test document - not a real firm or policy",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 1",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 10",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 2",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 3",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 4",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 5",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 6",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 7",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 8",
+  "Kestrel Ridge Bank Limited | Enhanced Customer Due Diligence Policy v3.2 | Internal Page 9"
+ ],
+ "sections": [
+  {
+   "type": "cover",
+   "id": "Cover",
+   "page": 1,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "Cover ¶1",
+     "text": "Kestrel Ridge Bank Limited",
+     "page": 1
+    },
+    {
+     "type": "paragraph",
+     "id": "Cover ¶2",
+     "text": "Enhanced Customer Due Diligence Policy",
+     "page": 1
+    },
+    {
+     "type": "paragraph",
+     "id": "Cover ¶3",
+     "text": "Version 3.2 | Effective 1 March 2026",
+     "page": 1
+    },
+    {
+     "type": "paragraph",
+     "id": "Cover ¶4",
+     "text": "Classification: Internal",
+     "page": 1
+    },
+    {
+     "type": "table",
+     "id": "Cover table1",
+     "page": 1,
+     "rows": [
+      {
+       "id": "Cover (Policy owner)",
+       "page": 1,
+       "cells": [
+        "Policy owner",
+        "Money Laundering Reporting Officer (MLRO)"
+       ]
+      },
+      {
+       "id": "Cover (Approved by)",
+       "page": 1,
+       "cells": [
+        "Approved by",
+        "Board Risk Committee, 18 February 2026"
+       ]
+      },
+      {
+       "id": "Cover (Next review due)",
+       "page": 1,
+       "cells": [
+        "Next review due",
+        "February 2027"
+       ]
+      },
+      {
+       "id": "Cover (Applies to)",
+       "page": 1,
+       "cells": [
+        "Applies to",
+        "All business lines, staff and contractors of Kestrel Ridge Bank Limited"
+       ]
+      },
+      {
+       "id": "Cover (Related documents)",
+       "page": 1,
+       "cells": [
+        "Related documents",
+        "Financial Crime Policy; Customer Due Diligence Policy; Customer Risk Assessment Methodology; Transaction Monitoring Standard; Sanctions Policy"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "Document control",
+   "title": "Document control",
+   "page": 2,
+   "children": [
+    {
+     "type": "table",
+     "id": "Document control table1",
+     "header": [
+      "Version",
+      "Date",
+      "Summary of changes",
+      "Author"
+     ],
+     "page": 2,
+     "rows": [
+      {
+       "id": "Document control (2.0)",
+       "page": 2,
+       "cells": [
+        "2.0",
+        "June 2022",
+        "Full rewrite following firm-wide risk assessment",
+        "Financial Crime Compliance"
+       ]
+      },
+      {
+       "id": "Document control (3.0)",
+       "page": 2,
+       "cells": [
+        "3.0",
+        "March 2024",
+        "Domestic PEP approach updated; approval matrix revised",
+        "Financial Crime Compliance"
+       ]
+      },
+      {
+       "id": "Document control (3.1)",
+       "page": 2,
+       "cells": [
+        "3.1",
+        "April 2025",
+        "Correspondent banking section expanded",
+        "Financial Crime Compliance"
+       ]
+      },
+      {
+       "id": "Document control (3.2)",
+       "page": 2,
+       "cells": [
+        "3.2",
+        "February 2026",
+        "Annual review; minor drafting changes; Appendix A checklist added",
+        "MLRO"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "Contents",
+   "title": "Contents",
+   "page": 2,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "Contents ¶1",
+     "text": "1. Purpose and scope",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶2",
+     "text": "2. Regulatory framework",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶3",
+     "text": "3. Definitions",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶4",
+     "text": "4. Roles and responsibilities",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶5",
+     "text": "5. When enhanced due diligence must be applied",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶6",
+     "text": "6. Enhanced due diligence measures",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶7",
+     "text": "7. Specific enhanced due diligence situations",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶8",
+     "text": "8. Approvals and escalation",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶9",
+     "text": "9. Ongoing monitoring and periodic review",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶10",
+     "text": "10. Declining and exiting relationships",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶11",
+     "text": "11. Record keeping",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶12",
+     "text": "12. Training",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶13",
+     "text": "13. Policy governance",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶14",
+     "text": "Appendix A: EDD checklist",
+     "page": 2
+    },
+    {
+     "type": "paragraph",
+     "id": "Contents ¶15",
+     "text": "Appendix B: Higher-risk factors",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "1",
+   "number": "1",
+   "title": "Purpose and scope",
+   "page": 3,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "1.1",
+     "number": "1.1",
+     "text": "This Policy sets out the minimum standards Kestrel Ridge Bank Limited (the “Bank”) applies when a customer relationship or transaction presents a higher risk of money laundering or terrorist financing and enhanced customer due diligence (“EDD”) is required.",
+     "page": 3
+    },
+    {
+     "type": "paragraph",
+     "id": "1.2",
+     "number": "1.2",
+     "text": "EDD is applied in addition to, and not instead of, the customer due diligence (“CDD”) measures set out in the Bank's Customer Due Diligence Policy.",
+     "page": 3
+    },
+    {
+     "type": "paragraph",
+     "id": "1.3",
+     "number": "1.3",
+     "text": "This Policy applies to all customers of the Bank's Retail, Private Banking, Commercial Banking and Transaction Banking divisions, including respondent institutions to which the Bank provides correspondent services.",
+     "page": 3
+    },
+    {
+     "type": "paragraph",
+     "id": "1.4",
+     "number": "1.4",
+     "text": "The Bank does not provide life insurance or other long-term insurance products. Requirements relating to the beneficiaries of life insurance policies therefore do not apply to the Bank and are outside the scope of this Policy.",
+     "page": 3
+    },
+    {
+     "type": "paragraph",
+     "id": "1.5",
+     "number": "1.5",
+     "text": "Compliance with this Policy is mandatory. Any deviation requires a documented dispensation approved by the MLRO.",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "2",
+   "number": "2",
+   "title": "Regulatory framework",
+   "page": 3,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "2.1",
+     "number": "2.1",
+     "text": "This Policy is designed to meet the Bank's obligations under:",
+     "page": 3,
+     "children": [
+      {
+       "type": "item",
+       "id": "2.1 [1]",
+       "label": "-",
+       "text": "the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (the “MLRs”), in particular regulations 33 to 35;",
+       "page": 3
+      },
+      {
+       "type": "item",
+       "id": "2.1 [2]",
+       "label": "-",
+       "text": "the Proceeds of Crime Act 2002 and the Terrorism Act 2000;",
+       "page": 3
+      },
+      {
+       "type": "item",
+       "id": "2.1 [3]",
+       "label": "-",
+       "text": "the FCA Handbook, including SYSC 6.3; and",
+       "page": 3
+      },
+      {
+       "type": "item",
+       "id": "2.1 [4]",
+       "label": "-",
+       "text": "guidance issued by the Joint Money Laundering Steering Group (“JMLSG”) and the FCA's guidance on the treatment of politically exposed persons.",
+       "page": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "3",
+   "number": "3",
+   "title": "Definitions",
+   "page": 4,
+   "children": [
+    {
+     "type": "table",
+     "id": "3 table1",
+     "header": [
+      "Term",
+      "Meaning"
+     ],
+     "page": 4,
+     "rows": [
+      {
+       "id": "3 (Beneficial owner)",
+       "page": 4,
+       "cells": [
+        "Beneficial owner",
+        "Has the meaning given in regulations 5 and 6 of the MLRs."
+       ]
+      },
+      {
+       "id": "3 (Business-Wide Risk Assessment (BWRA))",
+       "page": 4,
+       "cells": [
+        "Business-Wide Risk Assessment (BWRA)",
+        "The Bank's assessment of the money laundering and terrorist financing risks to which its business is subject, maintained by Financial Crime Compliance."
+       ]
+      },
+      {
+       "id": "3 (Customer Risk Assessment (CRA))",
+       "page": 4,
+       "cells": [
+        "Customer Risk Assessment (CRA)",
+        "The risk rating (Low, Medium or High) assigned to each customer under the Customer Risk Assessment Methodology."
+       ]
+      },
+      {
+       "id": "3 (High-risk third country)",
+       "page": 4,
+       "cells": [
+        "High-risk third country",
+        "A country identified by the European Commission as a high-risk third country in Commission Delegated Regulation (EU) 2016/1675, as amended."
+       ]
+      },
+      {
+       "id": "3 (Politically exposed person (PEP))",
+       "page": 4,
+       "cells": [
+        "Politically exposed person (PEP)",
+        "An individual entrusted with prominent public functions, other than as a middle-ranking or more junior official, as described in section 7.3."
+       ]
+      },
+      {
+       "id": "3 (Family member)",
+       "page": 4,
+       "cells": [
+        "Family member",
+        "The spouse or civil partner of a PEP; the children of a PEP and their spouses or civil partners; and the parents of a PEP."
+       ]
+      },
+      {
+       "id": "3 (Domestic PEP)",
+       "page": 4,
+       "cells": [
+        "Domestic PEP",
+        "A PEP entrusted with prominent public functions by the United Kingdom."
+       ]
+      },
+      {
+       "id": "3 (Respondent)",
+       "page": 4,
+       "cells": [
+        "Respondent",
+        "A credit or financial institution to which the Bank provides correspondent services."
+       ]
+      },
+      {
+       "id": "3 (Senior Management)",
+       "page": 4,
+       "cells": [
+        "Senior Management",
+        "An officer or employee of the Bank with sufficient knowledge of the Bank's money laundering and terrorist financing risk exposure, and sufficient authority, to take decisions affecting that exposure. The individuals designated for EDD approvals are listed in section 8."
+       ]
+      },
+      {
+       "id": "3 (Shell bank)",
+       "page": 4,
+       "cells": [
+        "Shell bank",
+        "A credit or financial institution incorporated in a jurisdiction in which it has no physical presence involving meaningful decision-making and management, and which is not part of a regulated financial group."
+       ]
+      },
+      {
+       "id": "3 (Source of funds (SoF))",
+       "page": 4,
+       "cells": [
+        "Source of funds (SoF)",
+        "The origin of the particular funds or assets involved in the business relationship or transaction."
+       ]
+      },
+      {
+       "id": "3 (Source of wealth (SoW))",
+       "page": 4,
+       "cells": [
+        "Source of wealth (SoW)",
+        "The origin of the customer's total body of wealth."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "4",
+   "number": "4",
+   "title": "Roles and responsibilities",
+   "page": 4,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "4.1",
+     "number": "4.1",
+     "text": "Board Risk Committee approves this Policy and receives quarterly management information on EDD relationships, approvals and overdue reviews.",
+     "page": 4
+    },
+    {
+     "type": "paragraph",
+     "id": "4.2",
+     "number": "4.2",
+     "text": "MLRO owns this Policy, oversees its implementation, and approves dispensations.",
+     "page": 4
+    },
+    {
+     "type": "paragraph",
+     "id": "4.3",
+     "number": "4.3",
+     "text": "Relationship Managers (first line) identify EDD triggers, gather EDD information and documentation, and prepare the EDD file for approval.",
+     "page": 4
+    },
+    {
+     "type": "paragraph",
+     "id": "4.4",
+     "number": "4.4",
+     "text": "Financial Crime Compliance (second line) reviews every EDD file before approval, provides challenge, and performs quality assurance testing on a sample of EDD files each quarter.",
+     "page": 4
+    },
+    {
+     "type": "paragraph",
+     "id": "4.5",
+     "number": "4.5",
+     "text": "Internal Audit (third line) provides independent assurance on the design and operating effectiveness of EDD controls.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "5",
+   "number": "5",
+   "title": "When enhanced due diligence must be applied",
+   "page": 4,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "5.1",
+     "number": "5.1",
+     "text": "Relationship Managers must apply EDD measures and enhanced ongoing monitoring, in addition to standard CDD, in each of the situations described in sections 5.2 to 5.7.",
+     "page": 4
+    },
+    {
+     "type": "subsection",
+     "id": "5.2",
+     "number": "5.2",
+     "title": "High risk identified through risk assessment",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.2.1",
+       "number": "5.2.1",
+       "text": "Where a customer is rated High under the Customer Risk Assessment Methodology, or where the Business-Wide Risk Assessment identifies the customer's sector, product or delivery channel as presenting a high risk of money laundering or terrorist financing.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "5.3",
+     "number": "5.3",
+     "title": "High-risk third countries",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.3.1",
+       "number": "5.3.1",
+       "text": "Where the Bank has, or proposes to have, a business relationship with a person established in a high-risk third country, or undertakes any transaction subject to CDD in which either party is established in a high-risk third country.",
+       "page": 5
+      },
+      {
+       "type": "paragraph",
+       "id": "5.3.2",
+       "number": "5.3.2",
+       "text": "A person is established in a country if: (a) for a legal person, it is incorporated in, or has its principal place of business in, that country (or, for a credit or financial institution, its principal regulatory authority is in that country); or (b) for an individual, they are resident in that country. Being born in a country is not, by itself, being established there.",
+       "page": 5
+      },
+      {
+       "type": "paragraph",
+       "id": "5.3.3",
+       "number": "5.3.3",
+       "text": "Section 5.3.1 does not apply to a customer that is a branch or majority-owned subsidiary of an entity established in a third country where: the parent entity is subject to, and supervised for compliance with, AML requirements equivalent to those in the UK; the branch or subsidiary complies fully with the group's policies and procedures; and Financial Crime Compliance, applying a risk-based approach, does not consider EDD necessary. The reasons must be recorded.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "5.4",
+     "number": "5.4",
+     "title": "Correspondent relationships",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.4.1",
+       "number": "5.4.1",
+       "text": "Where the Bank has, or proposes to have, a correspondent relationship involving the execution of payments with a credit or financial institution from outside the United Kingdom.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "5.5",
+     "number": "5.5",
+     "title": "Politically exposed persons",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.5.1",
+       "number": "5.5.1",
+       "text": "Where the Bank determines that a customer or potential customer, or the beneficial owner of a customer, is a PEP or a family member of a PEP.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "5.6",
+     "number": "5.6",
+     "title": "Complex or unusual transactions",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.6.1",
+       "number": "5.6.1",
+       "text": "Where a transaction is unusually complex or unusually large, given the nature of the transaction, or where there is an unusual pattern of transactions.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "5.7",
+     "number": "5.7",
+     "title": "Other higher-risk situations",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "5.7.1",
+       "number": "5.7.1",
+       "text": "In any other case which, by its nature, can present a higher risk of money laundering or terrorist financing, having regard to the risk factors in Appendix B.",
+       "page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "6",
+   "number": "6",
+   "title": "Enhanced due diligence measures",
+   "page": 5,
+   "children": [
+    {
+     "type": "subsection",
+     "id": "6.1",
+     "number": "6.1",
+     "title": "Minimum EDD measures",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "6.1.1",
+       "number": "6.1.1",
+       "text": "In every case where EDD applies, the Relationship Manager must:",
+       "page": 5,
+       "children": [
+        {
+         "type": "item",
+         "id": "6.1.1(a)",
+         "label": "a",
+         "text": "obtain additional information on the customer and on the customer's beneficial owner(s);",
+         "page": 5
+        },
+        {
+         "type": "item",
+         "id": "6.1.1(b)",
+         "label": "b",
+         "text": "obtain additional information on the intended nature of the business relationship;",
+         "page": 5
+        },
+        {
+         "type": "item",
+         "id": "6.1.1(c)",
+         "label": "c",
+         "text": "establish the source of funds and, for relationships rated High, the source of wealth;",
+         "page": 5
+        },
+        {
+         "type": "item",
+         "id": "6.1.1(d)",
+         "label": "d",
+         "text": "obtain Senior Management approval in accordance with section 8; and",
+         "page": 5
+        },
+        {
+         "type": "item",
+         "id": "6.1.1(e)",
+         "label": "e",
+         "text": "place the relationship under enhanced ongoing monitoring (see section 9).",
+         "page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "6.2",
+     "number": "6.2",
+     "title": "Additional measures",
+     "page": 5,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "6.2.1",
+       "number": "6.2.1",
+       "text": "Depending on the risks in the particular case, the Bank will also, where appropriate:",
+       "page": 5,
+       "children": [
+        {
+         "type": "item",
+         "id": "6.2.1(a)",
+         "label": "a",
+         "text": "seek additional independent, reliable sources to verify the information provided;",
+         "page": 5
+        },
+        {
+         "type": "item",
+         "id": "6.2.1(b)",
+         "label": "b",
+         "text": "take additional steps to understand the background, ownership and financial situation of the customer and of other parties to the transaction;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "6.2.1(c)",
+         "label": "c",
+         "text": "take further steps to be satisfied that the transaction is consistent with the purpose and intended nature of the business relationship; and",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "6.2.1(d)",
+         "label": "d",
+         "text": "increase the monitoring of the business relationship, including greater scrutiny of transactions.",
+         "page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "6.3",
+     "number": "6.3",
+     "title": "Assessing risk factors",
+     "page": 6,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "6.3.1",
+       "number": "6.3.1",
+       "text": "When assessing whether there is a high risk of money laundering or terrorist financing, and the extent of EDD measures required, staff must take account of the customer, product, service, transaction, delivery channel and geographical risk factors set out in Appendix B.",
+       "page": 6
+      },
+      {
+       "type": "paragraph",
+       "id": "6.3.2",
+       "number": "6.3.2",
+       "text": "The presence of one or more risk factors does not always mean that the risk is high. Staff must consider the factors together and record the reasons for their conclusion.",
+       "page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "7",
+   "number": "7",
+   "title": "Specific enhanced due diligence situations",
+   "page": 6,
+   "children": [
+    {
+     "type": "subsection",
+     "id": "7.1",
+     "number": "7.1",
+     "title": "High-risk third countries",
+     "page": 6,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "7.1.1",
+       "number": "7.1.1",
+       "text": "Where section 5.3 applies, EDD must include:",
+       "page": 6,
+       "children": [
+        {
+         "type": "item",
+         "id": "7.1.1(a)",
+         "label": "a",
+         "text": "obtaining additional information on the customer and on the customer's beneficial owner;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.1.1(b)",
+         "label": "b",
+         "text": "obtaining additional information on the intended nature of the business relationship;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.1.1(c)",
+         "label": "c",
+         "text": "obtaining information on the source of funds and source of wealth of the customer and of the customer's beneficial owner;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.1.1(d)",
+         "label": "d",
+         "text": "obtaining Senior Management approval for establishing or continuing the business relationship; and",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.1.1(e)",
+         "label": "e",
+         "text": "conducting enhanced monitoring of the relationship by increasing the number and timing of controls applied and selecting patterns of transactions that need further examination.",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "id": "7.1.2",
+       "number": "7.1.2",
+       "text": "Financial Crime Compliance will circulate updates to the list of high-risk third countries to all business lines within five working days of publication.",
+       "page": 6
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "7.2",
+     "number": "7.2",
+     "title": "Correspondent relationships",
+     "page": 6,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "7.2.1",
+       "number": "7.2.1",
+       "text": "Before establishing a correspondent relationship with a respondent from outside the United Kingdom, and in addition to the measures in section 6, the Bank must:",
+       "page": 6,
+       "children": [
+        {
+         "type": "item",
+         "id": "7.2.1(a)",
+         "label": "a",
+         "text": "gather sufficient information about the respondent to understand fully the nature of its business;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.2.1(b)",
+         "label": "b",
+         "text": "determine from publicly available information from credible sources the reputation of the respondent and the quality of supervision to which it is subject;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.2.1(c)",
+         "label": "c",
+         "text": "assess the respondent's anti-money laundering and counter-terrorist financing controls, including by obtaining a completed Wolfsberg Group CBDDQ;",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.2.1(d)",
+         "label": "d",
+         "text": "obtain Senior Management approval before establishing the new relationship; and",
+         "page": 6
+        },
+        {
+         "type": "item",
+         "id": "7.2.1(e)",
+         "label": "e",
+         "text": "document the respective responsibilities of the Bank and the respondent in a signed correspondent services agreement.",
+         "page": 6
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "id": "7.2.2",
+       "number": "7.2.2",
+       "text": "The Bank will not enter into, or continue, a correspondent relationship with a shell bank. Respondents must confirm annually that they are not shell banks.",
+       "page": 6
+      },
+      {
+       "type": "paragraph",
+       "id": "7.2.3",
+       "number": "7.2.3",
+       "text": "Correspondent relationships are reviewed at least annually, or sooner on a trigger event such as adverse media or a change in the respondent's ownership.",
+       "page": 6
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "7.3",
+     "number": "7.3",
+     "title": "Politically exposed persons",
+     "page": 6,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "7.3.1",
+       "number": "7.3.1",
+       "text": "Identification. All customers and beneficial owners are screened against a commercial PEP database at onboarding and daily thereafter. Relationship Managers must also record any PEP connection disclosed by the customer or otherwise known to them.",
+       "page": 6
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.2",
+       "number": "7.3.2",
+       "text": "Prominent public functions include: heads of state, heads of government, ministers and deputy or assistant ministers; members of parliament or similar legislative bodies; members of the governing bodies of political parties; members of supreme or constitutional courts or other high-level judicial bodies; members of courts of auditors or of the boards of central banks; ambassadors, chargés d'affaires and high-ranking officers in the armed forces; members of the administrative, management or supervisory bodies of state-owned enterprises; and directors, deputy directors and board members of international organisations.",
+       "page": 7
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.3",
+       "number": "7.3.3",
+       "text": "Risk assessment. Where a customer or potential customer is a PEP or a family member of a PEP, the Relationship Manager must assess the level of risk associated with that customer and the extent of EDD measures to be applied, taking account of the BWRA and of any relevant information provided by the FCA or HM Treasury.",
+       "page": 7
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.4",
+       "number": "7.3.4",
+       "text": "Domestic PEPs. The starting point for the assessment of a domestic PEP, or a family member of a domestic PEP, is that they present a lower level of risk than a non-domestic PEP. Where no other enhanced risk factors are present, the extent of EDD measures applied will be less than for a non-domestic PEP.",
+       "page": 7
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.5",
+       "number": "7.3.5",
+       "text": "Measures. Before establishing or continuing a business relationship with a PEP or a family member of a PEP, the Bank must:",
+       "page": 7,
+       "children": [
+        {
+         "type": "item",
+         "id": "7.3.5(a)",
+         "label": "a",
+         "text": "obtain Senior Management approval (see section 8);",
+         "page": 7
+        },
+        {
+         "type": "item",
+         "id": "7.3.5(b)",
+         "label": "b",
+         "text": "take adequate measures to establish the source of wealth and source of funds involved in the proposed business relationship or transactions; and",
+         "page": 7
+        },
+        {
+         "type": "item",
+         "id": "7.3.5(c)",
+         "label": "c",
+         "text": "where the relationship is entered into, conduct enhanced ongoing monitoring of the relationship.",
+         "page": 7
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.6",
+       "number": "7.3.6",
+       "text": "Former PEPs. Where a PEP is no longer entrusted with a prominent public function, the measures in section 7.3.5 will continue to apply for six months from the date on which the person ceased to hold that function. After that period the customer may be treated as a standard-risk customer unless other higher-risk factors are present.",
+       "page": 7
+      },
+      {
+       "type": "paragraph",
+       "id": "7.3.7",
+       "number": "7.3.7",
+       "text": "When a PEP leaves office, the measures in section 7.3.5 cease to apply to that PEP's family members.",
+       "page": 7
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "7.4",
+     "number": "7.4",
+     "title": "Complex or unusual transactions",
+     "page": 7,
+     "children": [
+      {
+       "type": "paragraph",
+       "id": "7.4.1",
+       "number": "7.4.1",
+       "text": "Where section 5.6 applies, the Bank must, as far as reasonably possible, examine the background and purpose of the transaction, and increase the degree and nature of monitoring of the business relationship in order to determine whether the transaction or the relationship appears to be suspicious.",
+       "page": 7
+      },
+      {
+       "type": "paragraph",
+       "id": "7.4.2",
+       "number": "7.4.2",
+       "text": "Where staff are not satisfied with the explanation obtained, they must submit an internal suspicious activity report to the MLRO without delay and must not tip off the customer.",
+       "page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "8",
+   "number": "8",
+   "title": "Approvals and escalation",
+   "page": 7,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "8.1",
+     "number": "8.1",
+     "text": "EDD approvals must be obtained from the Senior Management approvers below before the relationship is established or, for existing customers, within 10 working days of the trigger being identified. Approvals must be recorded in the customer file.",
+     "page": 7
+    },
+    {
+     "type": "table",
+     "id": "8 table1",
+     "header": [
+      "EDD situation",
+      "Approver (Senior Management)",
+      "Financial Crime Compliance review"
+     ],
+     "page": 7,
+     "rows": [
+      {
+       "id": "8 (High risk (CRA rating High))",
+       "page": 7,
+       "cells": [
+        "High risk (CRA rating High)",
+        "Divisional Managing Director",
+        "Required"
+       ]
+      },
+      {
+       "id": "8 (High-risk third country)",
+       "page": 7,
+       "cells": [
+        "High-risk third country",
+        "Chief Risk Officer or another Executive Committee member",
+        "Required"
+       ]
+      },
+      {
+       "id": "8 (Correspondent relationship)",
+       "page": 7,
+       "cells": [
+        "Correspondent relationship",
+        "Chief Risk Officer or another Executive Committee member",
+        "Required"
+       ]
+      },
+      {
+       "id": "8 (Non-domestic PEP or family member)",
+       "page": 7,
+       "cells": [
+        "Non-domestic PEP or family member",
+        "Executive Committee member and MLRO",
+        "Required"
+       ]
+      },
+      {
+       "id": "8 (Domestic PEP or family member (no other risk factors))",
+       "page": 8,
+       "cells": [
+        "Domestic PEP or family member (no other risk factors)",
+        "Head of Financial Crime",
+        "Required"
+       ]
+      },
+      {
+       "id": "8 (Complex or unusual transaction)",
+       "page": 8,
+       "cells": [
+        "Complex or unusual transaction",
+        "Divisional Managing Director",
+        "Required where SAR considered"
+       ]
+      }
+     ],
+     "page_end": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "9",
+   "number": "9",
+   "title": "Ongoing monitoring and periodic review",
+   "page": 8,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "9.1",
+     "number": "9.1",
+     "text": "All EDD relationships are flagged in the transaction monitoring system and subject to lower alert thresholds and enhanced scenario coverage.",
+     "page": 8
+    },
+    {
+     "type": "paragraph",
+     "id": "9.2",
+     "number": "9.2",
+     "text": "EDD relationships are reviewed in full at least every 12 months. The review must refresh the information obtained under section 6, re-confirm source of wealth and source of funds where relevant, and re-obtain approval under section 8 to continue the relationship.",
+     "page": 8
+    },
+    {
+     "type": "paragraph",
+     "id": "9.3",
+     "number": "9.3",
+     "text": "A trigger event (for example adverse media, a material change in ownership or activity, or a relevant alert) requires an event-driven review within 30 days.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "10",
+   "number": "10",
+   "title": "Declining and exiting relationships",
+   "page": 8,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "10.1",
+     "number": "10.1",
+     "text": "Where EDD cannot be completed to the Bank's satisfaction, the Bank must not establish the business relationship or carry out the transaction and, for existing customers, must take steps to terminate the relationship. The MLRO must consider whether a suspicious activity report is required.",
+     "page": 8
+    },
+    {
+     "type": "paragraph",
+     "id": "10.2",
+     "number": "10.2",
+     "text": "Where a customer is found to have provided false or stolen identification documents, the relationship must be referred to the MLRO, who will consider whether to submit a suspicious activity report and whether the relationship should be exited.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "11",
+   "number": "11",
+   "title": "Record keeping",
+   "page": 8,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "11.1",
+     "number": "11.1",
+     "text": "All EDD information, documents, risk assessments and approvals must be kept for at least five years after the end of the business relationship or the date of the occasional transaction.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "12",
+   "number": "12",
+   "title": "Training",
+   "page": 8,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "12.1",
+     "number": "12.1",
+     "text": "All customer-facing staff and Financial Crime Compliance staff complete EDD training on joining and annually thereafter. Completion is reported to the Board Risk Committee.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "13",
+   "number": "13",
+   "title": "Policy governance",
+   "page": 8,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "13.1",
+     "number": "13.1",
+     "text": "This Policy is reviewed at least annually by the MLRO and approved by the Board Risk Committee, or sooner following a material change in law, regulation or the Bank's risk profile.",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "Appendix A",
+   "number": "Appendix A",
+   "title": "EDD checklist",
+   "page": 9,
+   "children": [
+    {
+     "type": "paragraph",
+     "id": "Appendix A ¶1",
+     "text": "To be completed by the Relationship Manager and retained on the customer file.",
+     "page": 9
+    },
+    {
+     "type": "table",
+     "id": "Appendix A table1",
+     "header": [
+      "#",
+      "Check",
+      "Done"
+     ],
+     "page": 9,
+     "rows": [
+      {
+       "id": "Appendix A (1)",
+       "page": 9,
+       "cells": [
+        "1",
+        "EDD trigger(s) identified and recorded (section 5)",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (2)",
+       "page": 9,
+       "cells": [
+        "2",
+        "Additional information on customer and beneficial owner(s) obtained",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (3)",
+       "page": 9,
+       "cells": [
+        "3",
+        "Purpose and intended nature of relationship documented",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (4)",
+       "page": 9,
+       "cells": [
+        "4",
+        "Source of funds evidenced",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (5)",
+       "page": 9,
+       "cells": [
+        "5",
+        "Source of wealth evidenced (High risk, PEP, high-risk third country)",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (6)",
+       "page": 9,
+       "cells": [
+        "6",
+        "Adverse media and sanctions screening completed",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (7)",
+       "page": 9,
+       "cells": [
+        "7",
+        "Situation-specific measures completed (section 7)",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (8)",
+       "page": 9,
+       "cells": [
+        "8",
+        "Financial Crime Compliance review completed",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (9)",
+       "page": 9,
+       "cells": [
+        "9",
+        "Senior Management approval obtained and recorded (section 8)",
+        "[ ]"
+       ]
+      },
+      {
+       "id": "Appendix A (10)",
+       "page": 9,
+       "cells": [
+        "10",
+        "Enhanced monitoring flag set; review date scheduled",
+        "[ ]"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "section",
+   "id": "Appendix B",
+   "number": "Appendix B",
+   "title": "Higher-risk factors",
+   "page": 9,
+   "children": [
+    {
+     "type": "subsection",
+     "id": "Appendix B / Customer risk factors",
+     "title": "Customer risk factors",
+     "page": 9,
+     "children": [
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [1]",
+       "label": "-",
+       "text": "the business relationship is conducted in unusual circumstances;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [2]",
+       "label": "-",
+       "text": "the customer is resident in a geographical area of high risk;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [3]",
+       "label": "-",
+       "text": "the customer is a legal person or arrangement that is a vehicle for holding personal assets;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [4]",
+       "label": "-",
+       "text": "the customer is a company with nominee shareholders or shares in bearer form;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [5]",
+       "label": "-",
+       "text": "the customer is a cash-intensive business;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Customer risk factors [6]",
+       "label": "-",
+       "text": "the customer's corporate structure is unusual or excessively complex given the nature of its business.",
+       "page": 9
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "Appendix B / Product, service, transaction and delivery channel risk factors",
+     "title": "Product, service, transaction and delivery channel risk factors",
+     "page": 9,
+     "children": [
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [1]",
+       "label": "-",
+       "text": "the product involves private banking;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [2]",
+       "label": "-",
+       "text": "the product or transaction might favour anonymity;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [3]",
+       "label": "-",
+       "text": "non-face-to-face relationships or transactions without safeguards such as a compliant electronic identification process;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [4]",
+       "label": "-",
+       "text": "payments received from unknown or unassociated third parties;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [5]",
+       "label": "-",
+       "text": "new products, business practices or delivery mechanisms, or the use of new or developing technologies;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Product, service, transaction and delivery channel risk factors [6]",
+       "label": "-",
+       "text": "the provision of nominee directors, nominee shareholders or shadow directors, or the formation of companies in a third country.",
+       "page": 9
+      }
+     ]
+    },
+    {
+     "type": "subsection",
+     "id": "Appendix B / Geographical risk factors",
+     "title": "Geographical risk factors",
+     "page": 9,
+     "children": [
+      {
+       "type": "item",
+       "id": "Appendix B / Geographical risk factors [1]",
+       "label": "-",
+       "text": "countries identified by credible sources (such as FATF mutual evaluations) as not having effective AML/CTF systems;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Geographical risk factors [2]",
+       "label": "-",
+       "text": "countries identified by credible sources as having significant levels of corruption or other criminal activity, such as terrorism, money laundering or the production and supply of illicit drugs;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Geographical risk factors [3]",
+       "label": "-",
+       "text": "countries subject to sanctions, embargoes or similar measures;",
+       "page": 9
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Geographical risk factors [4]",
+       "label": "-",
+       "text": "countries providing funding or support for terrorism, or with designated terrorist organisations operating within their territory;",
+       "page": 10
+      },
+      {
+       "type": "item",
+       "id": "Appendix B / Geographical risk factors [5]",
+       "label": "-",
+       "text": "countries identified by FATF, the IMF, the World Bank, the OECD or other international bodies as not implementing the FATF Recommendations.",
+       "page": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
