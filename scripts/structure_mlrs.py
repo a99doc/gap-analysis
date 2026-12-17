@@ -35,6 +35,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from node_ids import assign_ids  # noqa: E402
 from pdf_lines import read_lines  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -755,6 +756,7 @@ def main() -> None:
     p.doc["explanatory_note"] = p.note.get("text", "")
     p.doc["outstanding_changes"] = re.sub(r"\s+", " ", outstanding).strip()
     check(p.doc)
+    assign_ids(p.doc)
     OUT.write_text(json.dumps(p.doc, ensure_ascii=False, indent=1) + "\n")
     print(f"body lines in: {len(body)}, lines placed: {counted}", file=sys.stderr)
     print(f"warnings: {len(warnings)}", file=sys.stderr)

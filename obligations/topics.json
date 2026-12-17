@@ -1,0 +1,37 @@
+{
+ "status": "draft: top-level topics cover the whole Regulations; subtopics are added Part by Part as entries are written",
+ "topics": [
+  {"key": "application", "title": "Application and scope"},
+  {"key": "risk-assessment", "title": "Risk assessment"},
+  {"key": "policies-controls", "title": "Policies, controls and procedures"},
+  {"key": "governance", "title": "Internal controls and governance"},
+  {"key": "training", "title": "Training"},
+  {"key": "customer-due-diligence", "title": "Customer due diligence"},
+  {
+   "key": "enhanced-due-diligence",
+   "title": "Enhanced due diligence",
+   "subtopics": [
+    {"key": "edd-general", "title": "When EDD applies and what it involves"},
+    {"key": "edd-risk-factors", "title": "Assessing high risk: risk factors"},
+    {"key": "edd-high-risk-countries", "title": "FATF call-for-action countries"},
+    {"key": "edd-unusual-transactions", "title": "Complex, large and unusual transactions"},
+    {"key": "edd-life-insurance", "title": "Life insurance beneficiaries"},
+    {"key": "correspondent-relationships", "title": "Correspondent relationships"},
+    {"key": "peps", "title": "Politically exposed persons"}
+   ]
+  },
+  {"key": "simplified-due-diligence", "title": "Simplified due diligence"},
+  {"key": "reliance", "title": "Reliance on third parties"},
+  {"key": "record-keeping", "title": "Record keeping and data protection"},
+  {"key": "beneficial-ownership", "title": "Beneficial ownership information"},
+  {"key": "account-information", "title": "Account and safe-deposit box information"},
+  {"key": "supervision", "title": "Supervision"},
+  {"key": "registration", "title": "Registration"},
+  {"key": "transfer-of-funds", "title": "Transfer of funds"},
+  {"key": "cryptoasset-transfers", "title": "Cryptoasset transfers"},
+  {"key": "information-and-investigation", "title": "Information, investigation and directions"},
+  {"key": "enforcement", "title": "Enforcement"},
+  {"key": "appeals", "title": "Appeals"},
+  {"key": "miscellaneous", "title": "Miscellaneous"}
+ ]
+}
